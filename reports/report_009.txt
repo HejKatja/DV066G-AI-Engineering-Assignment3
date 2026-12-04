@@ -1,0 +1,6 @@
+The integration with our third-party service keeps timing out. We're getting connection errors and the sync process fails repeatedly.
+
+Could you add retry logic or better timeout handling for external connections?
+
+Thanks,
+Robert

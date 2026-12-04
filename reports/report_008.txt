@@ -1,0 +1,6 @@
+When editing a document, sometimes the cursor jumps to an unexpected position and I lose my place in the text. This happens more frequently when using keyboard shortcuts.
+
+Is there a way to make the editor more stable during editing?
+
+Best,
+Lisa

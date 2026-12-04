@@ -1,0 +1,6 @@
+I'm trying to access the admin panel but it redirects me back to the login page even though I'm already logged in. The session seems to be getting invalidated unexpectedly.
+
+Also, would you consider adding a dark mode option for better readability?
+
+Best regards,
+Jennifer

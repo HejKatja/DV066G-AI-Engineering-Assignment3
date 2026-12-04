@@ -1,0 +1,8 @@
+The application crashes when I try to import the module after restarting the server. It seems like there's a missing dependency or configuration issue.
+
+Also, could you add better error messages so I know exactly what went wrong?
+
+Thanks!
+
+Best regards,
+Alex

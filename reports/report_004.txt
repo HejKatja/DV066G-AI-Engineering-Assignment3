@@ -1,0 +1,6 @@
+When I try to upload a file larger than 50MB, the system just hangs and doesn't show any progress indicator. It's been waiting for over an hour.
+
+Also, would it be helpful to have a timeout option or better feedback during large uploads?
+
+Best,
+Sarah

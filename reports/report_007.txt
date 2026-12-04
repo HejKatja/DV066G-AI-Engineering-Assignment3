@@ -1,0 +1,6 @@
+The notifications feature isn't working properly. I set up email alerts but they never arrive. Sometimes they show as 'delivered' in the system but I don't receive them.
+
+Can you investigate this?
+
+Regards,
+Michael

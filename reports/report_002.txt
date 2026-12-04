@@ -1,0 +1,6 @@
+I noticed that the search function returns results in a different order than expected. Sometimes it shows items alphabetically, other times by date.
+
+Is there a way to specify the sorting preference when searching?
+
+Regards,
+Maria

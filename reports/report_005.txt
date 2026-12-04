@@ -1,0 +1,6 @@
+The dashboard shows outdated statistics even after I updated the data yesterday. It seems like there's a caching issue.
+
+Can you add a refresh button or auto-refresh feature?
+
+Cheers,
+James

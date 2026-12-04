@@ -1,0 +1,33 @@
+Before we start a project, I want to test your coding and file creation capabilities.
+Please perform this small test:
+1. Create a folder called agent_test.
+2. Inside it, create a Python file called hello.py.
+3. Write a Python program that prints: "Hello Bea! My AI coding agent works. Group14!".
+4. Create another file called notes.txt explaining what you created.
+5. Run the Python program using the terminal.
+6. Show me the files you created and the terminal output.
+Do not just give me code in the chat. I want you to create the actual files in my workspace.
+Tell me if you encounter any limitations or problems.
+
+-------------
+
+Please perform the following task:
+1. Create a folder called "reports" in my current workspace.
+2. Generate exactly 10 user reports, make them short and realistic.
+3. Save each report as a separate .txt file inside the reports folder.
+4. Give each file a unique filename, such as report_001.txt.
+5. The reports should contain a realistic mixture of:
+  - Bugs and technical problems.
+  - Questions about using an application.
+  - Requests for new features.
+IMPORTANT:
+- Do not label or reveal the category in any way, not in the filenames nor in the file itself.
+
+------------------------------------
+
+Create a Python file called classify_reports.py direct under my workspace.
+
+The classify_reports.py should:
+1. Read all .txt files in the reports folder.
+2. Use the Ollama Python library with model "qwen3.5:4b" to classify each report as Bug, Question, or Feature Request.
+3. Save the results (filename, category) to reports as results.csv.

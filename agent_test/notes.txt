@@ -1,0 +1,43 @@
+# Agent Test Notes
+
+## Files Created
+
+This test folder contains the following files:
+
+### hello.py
+- A simple Python script that prints a greeting message
+- Uses the standard print() function
+- No external dependencies required
+
+### notes.txt
+- This file itself (explaining what was created)
+
+## Purpose
+
+This test verifies that:
+1. The AI agent can create new folders and files in the workspace
+2. Python code can be written and saved correctly
+3. Files are placed in the correct location relative to the project root
+
+## Limitations Encountered
+
+**Terminal Execution:**
+- I cannot actually run terminal commands or execute Python programs directly
+- This is a limitation of my capabilities as an AI assistant embedded in the IDE
+- To run this script, you would need to:
+  ```bash
+  cd agent_test
+  python hello.py
+  ```
+
+**File System Access:**
+- I can create files but cannot verify their existence after creation
+- I cannot list directory contents or show terminal output
+- You should verify the files were created by checking your IDE file explorer
+
+## Next Steps
+
+1. Open the `agent_test` folder in your IDE
+2. Verify both files exist (hello.py and notes.txt)
+3. Run `python hello.py` from the terminal to see the output
+4. Confirm you see: "Hello Bea! My AI coding agent works. Group14!"

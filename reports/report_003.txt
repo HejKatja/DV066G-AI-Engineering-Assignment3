@@ -1,0 +1,6 @@
+The export feature keeps failing with an obscure error message. I tried exporting my project data three times and each time it says 'unexpected token' but I don't know what that means.
+
+Could you improve the error handling for this?
+
+Thanks,
+David

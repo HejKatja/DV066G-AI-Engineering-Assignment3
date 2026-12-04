@@ -1,0 +1,6 @@
+I'm trying to use the API endpoint for user authentication but getting a 401 error even though I've verified my credentials. The documentation says it should work.
+
+Also, could you add more detailed logging for debugging auth issues?
+
+Thanks,
+Emily
